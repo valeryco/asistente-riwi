@@ -3,6 +3,8 @@
 Evidencia de la **Semana 1 de IA del Trayecto 2** (*Taller de experiencia de usuario para una aplicación con IA*).  
 Prototipo interactivo en **HTML, CSS y JavaScript** sin dependencias externas que simula un asistente de preguntas frecuentes para aspirantes y estudiantes de RIWI.
 
+https://valeryco.github.io/asistente-riwi/
+
 ---
 
 ## 1. Qué incluye la maqueta (`index.html`)
